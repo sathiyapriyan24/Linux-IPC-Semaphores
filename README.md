@@ -21,7 +21,11 @@ Execute the C Program for the desired output.
 # PROGRAM:
 
 ## Write a C program that implements a producer-consumer system with two processes using Semaphores.
+
 ```
+/*
+ * sem.c - Producer-Consumer using Semaphores
+ */
 #include <stdio.h>      
 #include <stdlib.h>     
 #include <unistd.h>     
@@ -115,15 +119,24 @@ int main() {
 
     return 0;
 }
+
+
 ```
 
 
-
 ## OUTPUT
-## Output
+$ ./sem.o 
 
-![Output Screenshot](exp5.png)
+<img width="1342" height="737" alt="image" src="https://github.com/user-attachments/assets/6f209d75-070f-4016-8c66-85e303b60f55" />
 
+<img width="1315" height="777" alt="image" src="https://github.com/user-attachments/assets/8b107104-3c90-49ae-b6e5-2ca89a2ae17b" />
+
+
+$ ipcs
+
+<img width="1919" height="796" alt="image" src="https://github.com/user-attachments/assets/ed11b5c8-ceb1-4d70-bca7-d1c6504517d6" />
+
+<img width="1901" height="788" alt="image" src="https://github.com/user-attachments/assets/a0e9965c-9a00-4bb0-8bc2-fe79bbbb09f3" />
 
 
 
